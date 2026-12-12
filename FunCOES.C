@@ -23,6 +23,18 @@ float nMenor(float vl1, float vl2){
     return vlMenor;
 }
 
+int contarCaracteres(char texto[]){
+
+    int contador = 0;
+
+    for(int i = 0; texto[i] != '\0'; i++){
+        contador++;
+        i++;
+    }
+
+    return i;
+}
+
 
 
 
